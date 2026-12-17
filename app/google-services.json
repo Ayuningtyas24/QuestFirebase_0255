@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "957351215510",
+    "project_id": "kotlinfirebase-5b36c",
+    "storage_bucket": "kotlinfirebase-5b36c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957351215510:android:2639bc6997723d7b771db7",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfRBeX687M8KEsS71y6sF8tnrZsbgl698"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
